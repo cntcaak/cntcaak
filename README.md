@@ -1,99 +1,85 @@
 <h1 align="center">Akber Ali Khan</h1>
 
 <h3 align="center">
-Mechanical Engineer • Machine Learning • Intelligent Systems
+Mechanical Engineer | Quality Engineering | cGMP Manufacturing Quality | GD&T
 </h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=24&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=700&lines=Mechanical+Engineer;Building+Intelligent+Systems;Machine+Learning+%7C+Computer+Vision;Engineering+Optimization+with+AI" />
+Wood Dale, IL · U.S. Permanent Resident — authorized to work in the U.S. without sponsorship
+</p>
+
+<p align="center">
+<a href="https://aak.is-a.dev">Portfolio</a> ·
+<a href="https://linkedin.com/in/cntcaak">LinkedIn</a> ·
+<a href="mailto:cntc.aak@gmail.com">cntc.aak@gmail.com</a>
 </p>
 
 ---
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=180&section=header"/>
+## Summary
 
-# About Me
+Mechanical Engineering graduate (B.E., 2024) moving into quality engineering, with hands-on cGMP manufacturing experience as an MQ Inspector I at NOW Foods: performing line clearances and in-process inspections per SOP, and troubleshooting, documenting, and closing nonconformance reports (NCMRs). Uses Oracle E-Business Suite (EBS) to verify batch records and LIMS to manage samples. Background in GD&T, dimensional inspection, DOE, and statistical quality control, including a 12% defect-rate reduction at Dynamique Industries.
 
-Mechanical Engineer focused on building intelligent systems at the intersection of:
+## Technical Skills
 
-* Artificial Intelligence
-* Machine Learning
-* Engineering Optimization
-* Computer Vision
-* Real-world AI Applications
+**Quality Systems:** cGMP, SOP Compliance, Nonconformance Reporting (NCMR), Root-Cause Analysis, Batch Record Review, Line Clearance, Lot Traceability, Documentation Review
 
-Currently transitioning from Mechanical Engineering into AI Engineering through projects, open-source contributions, and production-focused systems.
+**Quality Tools & Data:** GD&T, Dimensional Inspection, Metrology, Statistical Quality Control, DOE (Taguchi), Minitab, Microsoft Excel, Oracle E-Business Suite (EBS), LIMS, Python
 
----
+**Engineering:** SolidWorks, AutoCAD, ANSYS Workbench, Finite Element Analysis (FEA), Machine Design, Engineering Drawings, FDM 3D Printing
 
-# Tech Stack
+## Professional Experience
 
-<p align="left">
+### NOW Foods — MQ Inspector I, Weekend D Shift
+*Bloomingdale, IL · November 2026 – Present · 1+ month*
 
-<img src="https://skillicons.dev/icons?i=python,tensorflow,sklearn,fastapi,streamlit,nextjs,typescript,tailwind,git,github,vscode,mysql" />
+- Perform line clearances, pre-flight checks, and hands-on in-process inspections in a cGMP environment, following SOPs and batch production records to prevent mix-ups and cross-contamination across vitamin, oil, powder, and blending areas.
+- Open, document, and close Non-Conformance Material Reports (NCMRs) for SOP deviations and process issues; troubleshoot and resolve them with production and the MQ Lead as quickly as possible, often within the same shift.
+- Verify batch details, lot status, and bulk status in Oracle E-Business Suite (EBS) by batch-number search; confirm documentation accuracy and completeness after production tickets close and update bulk status as needed.
+- Print sample labels and manage and review samples in LIMS for laboratory testing; communicate quality problems to the supervisor / lead and operations personnel.
 
-</p>
+### Dynamique Industries — Quality Inspector Intern
+*Secunderabad, India · March – May 2023 · 3 months*
 
----
+- Verified dimensional data for mechanical components against engineering drawings and specifications; documented out-of-tolerance conditions and communicated them to production to support corrective actions.
+- Applied statistical quality-control methods and trend analysis to recurring dimensional issues, contributing to a 12% reduction in component defect rate.
 
-# Featured Projects
+### Amazon — Customer Service Associate (CSA)
+*Hyderabad, India · May 2024 – September 2025 · 1.5 years*
+
+- Troubleshot process issues in a high-volume contact center using structured root-cause analysis; proposed workflow improvements adopted by the team and trained new hires on documented resolution processes.
+
+## Engineering Projects
+
+### Design and Analysis of a 3D-Printed Piston Using FDM
+*B.E. Capstone Project*
+
+Led a 3-person team through design, simulation, and fabrication of a working PLA prototype via FDM; performed structural and thermal FEA in ANSYS Workbench and ran a Taguchi DOE study in Minitab.
+
+### Portfolio Website
+
+Personal portfolio with a floating skills cloud, experience timeline, and downloadable resume — live at [aak.is-a.dev](https://aak.is-a.dev).
 
 ### Neuro-TopOpt
 
 AI-driven topology optimization platform using TensorFlow U-Net + FEA.
 
-### FarmFin Assist
+## Education & Certifications
 
-AI-powered agricultural finance assistant with multilingual support.
+**Deccan College of Engineering and Technology** — Hyderabad, India
+*Bachelor of Engineering, Mechanical Engineering · 2020 – 2024*
 
-### Portfolio Website
+Coursework: Thermodynamics, Fluid Mechanics, Heat Transfer, Machine Design, FEA, Metrology
 
-Premium animated portfolio built with Next.js + Framer Motion.
-
-### PennyWise AI
-
-Financial AI application with analytics and parsing workflows.
+**Certification:** Professional in Mechanical CADD (AutoCAD, SolidWorks and ANSYS)
 
 ---
-
-# Portfolio
-
-🌐 https://aak.is-a.dev/
-
----
-
-# GitHub Analytics
 
 <p align="center">
-
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=cntcaak&show_icons=true&theme=tokyonight&hide_border=true"/>
-
 <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=cntcaak&theme=tokyonight&hide_border=true"/>
-
 </p>
-
----
-
-## 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/cntcaak/cntcaak/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-</p>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer"/>
-
---- 
-
-# Connect With Me
-
-<p align="left">
-
-<a href="https://github.com/cntcaak">
-<img src="https://skillicons.dev/icons?i=github" />
-</a>
-
-<a href="https://linkedin.com/in/cntcaak">
-<img src="https://skillicons.dev/icons?i=linkedin" />
-</a>
-
+<img src="https://raw.githubusercontent.com/cntcaak/cntcaak/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
 </p>
